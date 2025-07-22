@@ -29,7 +29,7 @@ A modern, interactive healthcare chatbot powered by AI that provides healthcare 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/AI-Healthcare-Chatbot.git
+   git clone https://github.com/shuvrajit-dey21/AI-Healthcare-Chatbot.git
    cd AI-Healthcare-Chatbot
    ```
 
